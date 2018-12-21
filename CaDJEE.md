@@ -1,19 +1,24 @@
 # Concept
-Le but serai de faire un site de petites annonces en ligne (ie: [Anibis](anibis.ch)) avec pour thème l'exorcisme.
+Le but serait de faire un site de petites annonces en ligne (ie: [Anibis](anibis.ch)) avec pour thème l'exorcisme.
 
-Il serai décomposé en plusieurs parties :
+Il serait décomposé en plusieurs parties :
 - Création de comptes
-- Les annonces avec la possibilité d'effectué des recherches.
+- Les annonces avec la possibilité d'effectuer des recherches.
 - Les profils des annonceurs (exorcistes)
-- Pages d'administrations
+- Pages d'administration
 
 ## Rôles
 - Utilisateurs
     - Inscription libre
     - Exorciste
-        - Créer des annonces
-        - Profil de l'exorciste / Contact
+        - Créer des annonces, proposition.
+        - Profil de l'exorciste / contact.
     - Client
+        - Créer des annonces, de requête.
+        - Voter
+        - Commenter
+        - Consulter les infos de l'exorciste
+    - Visiteur (sans connexion)
         - Consulter des annonces
     - Possibilité de supprimer son propre compte
 - Administrateur
@@ -34,7 +39,7 @@ Il serai décomposé en plusieurs parties :
 - Prix
 - Région
 - Religion
-- Évaluation de l'annonce
+- Infos du posteur
 
 ## Recherches / Filtres
 - Basiques
@@ -42,13 +47,17 @@ Il serai décomposé en plusieurs parties :
     - Région
 - Avancés
     - Spécialisation
-    - Note
+    - Renommée de l'exorciste / Note
     - Nombre de fois engagés
     - Religion
+    - Nom
 
 ## Nice-To-Have
 - Lexique des démons
 - Tutos rituels
 - Nombre de fois engagé
-- Mailbox, pour la prise de contact avec les exorciste
+- Sécurisation des informations de contact
+    - Mailbox
+    - ou
+    - Captcha
 - Un dashboard administrateur, pour avoir des states
