@@ -1,3 +1,15 @@
+---
+documentclass: "article"
+title: "Cahier des charges - Holygram - Projet Spring"
+papersize: "a4"
+institute: "Haute École Arc"
+author: "Raphaël Margueron / Fabien Mottier / Segan Salomon"
+date: "Haute École Arc, le 10 janvier 2019"
+geometry: margin=2cm
+linestretch: 1.3
+output: pdf_document
+---
+
 # Concept
 Le but serait de faire un site de petites annonces en ligne (ie: [Anibis](anibis.ch)) avec pour thème l'exorcisme.
 
