@@ -10,6 +10,8 @@ linestretch: 1.17
 output: pdf_document
 ---
 
+[Version PDF](Cahier-des-chargesV2.pdf)
+
 # Concept
 Le but serait de faire un site avec pour thème l'exorcisme. Les exorcistes pourront ainsi proposer leurs services en se créant un profil configurable sur le site. Un compte utilisateur permettra de voir les informations de contact des exorcistes et permettra de les évaluer.
 
