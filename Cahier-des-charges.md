@@ -11,32 +11,32 @@ output: pdf_document
 ---
 
 # Concept
-Le but serait de faire un site de petites annonces en ligne (ie: [Anibis](anibis.ch)) avec pour thème l'exorcisme. Les exorcistes pourront ainsi proposer leurs services en créant une annonce et n'importe qui pourra prendre contact et engager un exorciste via l'annonce.
+Le but serait de faire un site de petites annonces en ligne (ie: [Anibis](anibis.ch)) avec pour thème l'exorcisme. Les exorcistes pourront ainsi proposer leurs services en se créant un profil sur le site et n'importe quel utilisateur authentifié pourra prendre contact avec l'un d'eux.
 
-Il serait décomposé en plusieurs parties :
+Le site serait décomposé en plusieurs parties :
 
-- Création de comptes
-- Les annonces avec la possibilité d'effectuer des recherches.
-- Les profils des annonceurs (exorcistes)
+- Création de compte
+- Les profils des exorcistes
+- Une page de recherche
 - Pages d'administration
 
 # Fonctionnalités
 
 ## Fonctionnalités minimales
 
-- Créer un compte
+- Créer un compte utilisateur
 
 L'utilisateur peut se créer un compte de type client ou exorciste et ainsi se connecter pour utiliser plus de fonctionnalités.
 
-- Créer une annonce
+- Créer un compte d'exorciste
 
-L'exorciste peut offrir ses services en créant une annonce que n'importe qui peut consulter.
+L'exorciste peut offrir ses services en créant un compte sur le site, ainsi n'importe qui peut consulter ses informations. Les utilisateurs authentifiés pourront prendre contact avec.
 
-- Visionner les annonces
+- Visionner les profils d'exorcistes
 
-Tout le monde peut visionner l'ensemble des annonces, mais les visiteurs (Sans compte) ne peuvent pas voir les informations de contact.
+Tout le monde peut visionner l'ensemble des profils d'exorcistes, mais les visiteurs (Sans compte) ne peuvent pas voir les informations de contact.
 
-- Faire une recherche d'annonce spécifique
+- Faire une recherche d'exorciste spécifique
     - La recherche basique permet de rechercher par prix et région
     - La recherche avancée permet de rechercher par prix, région, spécialisation, renommée de l'exorciste (note), religion et nom.
 
@@ -60,37 +60,30 @@ Les clients peuvent noter les exorcistes en fonction du travail effectué.
 
 |                                       | Visiteur | Client | Exorciste | Administrateur |
 | ------------------------------------- | :------: | :----: | :-------: | :------------: |
-| Consulter les annonces                | x        | x      | x         | x              |
+| Consulter les profils d'exorcistes    | x        | x      | x         | x              |
 | Faire une recherche basique           | x        | x      | x         | x              |
 | Faire une recherche avancée           | x        | x      | x         | x              |
-| Consulter les contacts des exorcistes | x        | x      |           | x              |
-| Editer son propre compte              |          | x      | x         | x              |
+| Consulter les contacts des exorcistes |          | x      |           | x              |
+| Éditer son propre compte              |          | x      | x         | x              |
 | Consulter les profils d'exorcistes    |          | x      | x         | x              |
-| Commenter une annonce                 |          | x      | x         | x              |
+| Laisser un commentaire sur le profil d'un exorciste |          | x      | x         | x            |
 | Noter un exorciste                    |          | x      |           | x              |
-| Créer une annonce                     |          |        | x         | x              |
-| Editer sa propre annonce              |          |        | x         | x              |
-| Supprimer sa propre annonce           |          |        | x         | x              |
-| Editer n'importe quel commentaire     |          |        |           | x              |
+| Éditer n'importe quel commentaire     |          |        |           | x              |
 | Supprimer n'importe quel compte       |          |        |           | x              |
-| Supprimer n'importe quelle annonce    |          |        |           | x              |
 | Supprimer n'importe quel commentaire  |          |        |           | x              |
 
 # Profils d'exorciste
 - Présentation de l'exorciste
 
-Affichage du nom, petite description personnalisé,
+* Données
+    - Nom
+    - Images?
+    - Description
+    - Prix
+    - Région
+    - Religion
 
 - Spécialisation (type de démons)
 - Avis sur l'exorciste
     - Commentaires
     - Évaluation de l'exorciste avec des notes (1-10)
-
-# Annonces
-- Titre
-- Images
-- Description
-- Prix
-- Région
-- Religion
-- Infos du posteur
