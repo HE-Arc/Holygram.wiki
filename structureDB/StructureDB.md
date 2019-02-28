@@ -4,7 +4,7 @@
 
 [db_holygram.bak](structure-donnees/maquette/db_holygram.mwb.bak)
 
-![](structure-donnees/maquettes/db_holygram.png)
+![](structureDB/maquette/db_holygram.png)
 
 # Types utilisateurs
 
