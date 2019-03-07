@@ -67,16 +67,12 @@ Voici la liste des rôles, avec les droits affectés.
 | Consulter les profils d'exorcistes    | x        | x      | x         | x              |
 | Faire une recherche basique           | x        | x      | x         | x              |
 | Faire une recherche avancée           | x        | x      | x         | x              |
-|||||
 | Éditer son profil d'exorciste              |          |       | x         |              |
-|||||
 | Laisser un commentaire sur le profil d'un exorciste |          | x      |          | x            |
-| Consulter les information de contact (email, tel, etc.) des exorcistes |          | x      |           | x              |
+| Consulter les information de contact (email, tel, etc.) des exorcistes |          | x      |           | x       |
 | Noter un exorciste                    |          | x      |           | x              |
-|||||
 | Supprimer son propre compte              |          | x      | x         |              |
 | Éditer son propre compte              |          | x      | x         |              |
-|||||
 | Retirer n'importe quel commentaire  |          |        |           | x              |
 | Supprimer n'importe quel compte (sauf le sien)      |          |        |           | x              |
 
