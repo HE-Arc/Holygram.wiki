@@ -56,7 +56,7 @@ Les clients peuvent noter les exorcistes en fonction du travail effectué.
 - Les clients peuvent consulter des statistiques sur les exorcistes comme le nombre de fois qu'ils ont été engagés ou leur nombre de réussites.
 - Le client peut prendre contact avec l'exorciste à l'aide d'un formulaire, le site enverra alors un e-mail à l'exorciste.
 
-# Détailles des fonctionnalités
+# Détails des fonctionnalités
 
 ## Rôles
 
