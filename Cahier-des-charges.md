@@ -20,7 +20,6 @@ Le site serait décomposé en plusieurs parties :
 - Création de compte
 - Les profils des exorcistes
 - Une page de recherche d'exorciste
-- Pages d'administration des comptes
 
 # Fonctionnalités
 
@@ -46,8 +45,6 @@ Tout le monde peut visionner l'ensemble des profils d'exorcistes, mais les visit
 
 Les clients peuvent noter les exorcistes en fonction du travail effectué.
 
-- L'administrateur peut supprimer un compte ou une annonce
-
 ## Fonctionnalités optionnelles
 
 - L'administrateur peut consulter un Dashboard avec les statistiques de son site et de ses utilisateurs.
@@ -62,19 +59,21 @@ Les clients peuvent noter les exorcistes en fonction du travail effectué.
 
 Voici la liste des rôles, avec les droits affectés.
 
-|                                       | Visiteur | Client | Exorciste | Administrateur |
-| ------------------------------------- | :------: | :----: | :-------: | :------------: |
-| Consulter les profils d'exorcistes    | x        | x      | x         | x              |
-| Faire une recherche basique           | x        | x      | x         | x              |
-| Faire une recherche avancée           | x        | x      | x         | x              |
-| Éditer son profil d'exorciste              |          |       | x         |              |
-| Laisser un commentaire sur le profil d'un exorciste |          | x      |          | x            |
-| Consulter les information de contact (email, tel, etc.) des exorcistes |          | x      |           | x       |
-| Noter un exorciste                    |          | x      |           | x              |
-| Supprimer son propre compte              |          | x      | x         |              |
-| Éditer son propre compte              |          | x      | x         |              |
-| Retirer n'importe quel commentaire  |          |        |           | x              |
-| Supprimer n'importe quel compte (sauf le sien)      |          |        |           | x              |
+|                                       | Visiteur | Client | Exorciste |
+| ------------------------------------- | :------: | :----: | :-------: |
+| Se créer un compte    | x        |        |           |
+| Se connecter    | x        |        |           |
+| Consulter les profils d'exorcistes    |          | x      | x         |
+| Faire une recherche basique           |          | x      | x         |
+| Faire une recherche avancée           |          | x      | x         |
+| Éditer son profil d'exorciste              |          |       | x         |
+| Laisser un commentaire sur le profil d'un exorciste |          | x      |          |
+| Consulter les information de contact (email, tel, etc.) des exorcistes |          | x      |           |
+| Noter un exorciste                    |          | x      |           |
+| Supprimer son propre compte              |          | x      | x         |
+| Éditer son propre compte              |          | x      | x         |
+| Retirer n'importe quel commentaire  |          |        |           |
+| Supprimer n'importe quel compte (sauf le sien)      |          |        |           |
 
 # Profils d'exorciste
 - Présentation de l'exorciste
